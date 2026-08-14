@@ -1,0 +1,10 @@
+#include <Wire.h>
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+#define LDR_PIN 34
+#define PIR_PIN 27
+#define LED_LIVING 25
+#define LED_BEDROOM 26
+#define LED_CORRIDOR 33
+#define SCREEN_WIDTH 128
+#define SCREEN_
